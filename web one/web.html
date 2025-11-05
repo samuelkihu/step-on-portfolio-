@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Samuel's Portfolio - Web Developer & Programmer">
+    <title>My Portfolio</title>
+    <style>
+        body {
+            margin: 10px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            height: auto;
+            border-radius: 12px;
+            background-color: rgb(4, 17, 42);
+
+        }
+
+        .navigation {
+            text-align: right;
+            padding: 2px;
+            position: sticky;
+            z-index: 1000;
+            border-radius: 12px;
+            top: 0;
+            background-color: rgb(4, 17, 42);
+            backdrop-filter: blur(1px);
+        }
+
+        .navigation ul {
+            padding: 0;
+            margin: 0;
+        }
+
+        .navigation ul li {
+            list-style: none;
+            display: inline-block;
+        }
+
+        .navigation ul li a {
+            color: rgb(255, 252, 252);
+            height: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition-duration: 0.3s;
+            margin-right: 150px;
+            display: inline-block;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .navigation ul li a:hover {
+            color: rgb(134, 184, 224);
+            transform: scale(1.16);
+        }
+
+        .welcoming {
+            border-radius: 12px;
+            width: 100%;
+            height: 550px;
+            margin-top: 10px;
+        }
+
+        .tr {
+            color: rgb(248, 248, 248);
+            padding-top: 130px;
+            margin-left: 100px;
+        }
+
+        .tr h1 {
+            font-weight: bolder;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 40px;
+        }
+
+        .tr p {
+            font-weight: bolder;
+        }
+
+        button {
+            color: rgb(255, 255, 255);
+            background-color: rgb(116, 167, 116);
+            width: 160px;
+            margin-left: 20PX;
+            height: 35px;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-weight: bolder;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            transition: all 0.3s ease;
+            border-color: rgb(134, 184, 224);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            transform: scale(1.16);
+            color: rgb(221, 234, 234);
+        }
+
+        .body2 {
+            background-color: rgb(4, 17, 42);
+            height: auto;
+            width: 100%;
+            border-radius: 12px;
+            padding-bottom: 30px;
+        }
+
+        .body2 h3 {
+            margin: 20px 20px;
+            padding: 20px;
+            font-weight: bolder;
+            font-size: 26px;
+            color: white;
+            margin-top: 30px;
+        }
+
+        .skills {
+
+            height: 400px;
+            width: 300px;
+            margin: 20px;
+            text-align: center;
+            border-radius: 12px;
+            margin-left: 50px;
+            display: inline-block;
+            vertical-align: top;
+            box-sizing: border-box;
+            overflow: hidden;
+            color: white;
+        }
+
+        .overlay {
+            width: 100%;
+            height: 100%;
+            border-radius: 12px;
+        }
+
+        .skills h6 {
+            font-weight: bolder;
+            font-size: larger;
+            margin: 10px 0;
+        }
+
+        .skills p {
+            font-size: 12px;
+            line-height: 1.4;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            text-align: left;
+            font-weight: lighter;
+            margin: 10px 0;
+            height: 200px;
+            overflow-y: auto;
+            padding: 5px;
+        }
+
+        .skills button {
+            color: rgb(255, 255, 255);
+            background-color: rgb(116, 167, 116);
+            width: 100px;
+            margin: 10px 0;
+            height: 35px;
+            border-radius: 5px;
+            font-weight: bolder;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+        }
+
+        .projects {
+            background-color: rgb(4, 17, 42);
+            height: auto;
+            width: 100%;
+            border-radius: 12px;
+            color: white;
+            padding-bottom: 30px;
+        }
+
+        .ski {
+            height: 480px;
+            background-color: rgb(4, 17, 42);
+            width: 500px;
+            margin: 20px;
+            text-align: center;
+            border-radius: 12px;
+            display: inline-block;
+            vertical-align: top;
+            padding: 20px;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+
+        .ski h6 {
+            font-weight: bolder;
+            font-size: larger;
+            margin: 10px 0;
+        }
+
+        img {
+            height: 350px;
+            width: 450px;
+            border-radius: 12px;
+        }
+
+        .ski button {
+            color: rgb(255, 255, 255);
+            background-color: rgb(116, 167, 116);
+            width: 100px;
+            margin: 10px 0;
+            height: 35px;
+            border-radius: 5px;
+            font-weight: bolder;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+        }
+
+        .footr {
+            background-color: rgb(4, 17, 42);
+            color: rgb(255, 255, 255);
+            min-height: 240px;
+            width: 100%;
+            border-radius: 12px;
+            margin-top: 30px;
+            padding: 20px 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 30px;
+        }
+
+        .gg {
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            flex: 0 0 auto;
+        }
+
+        .gg h3 {
+            font-weight: bolder;
+            margin-bottom: 15px;
+            color: aliceblue;
+        }
+
+        .gg p {
+            font-weight: 600;
+            margin: 8px 0;
+        }
+
+        .divider {
+            width: 100%;
+            height: 2px;
+            background-color: aliceblue;
+            margin: 4px auto;
+            border-radius: 2px;
+        }
+
+        :root {
+            --primary-color: rgb(116, 167, 116);
+            --secondary-color: rgb(134, 184, 224);
+            --text-color: rgb(63, 61, 61);
+            --background-color: whitesmoke;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                height: auto;
+            }
+
+            .navigation ul li a {
+                margin-right: 20px;
+                height: 60px;
+                line-height: 60px;
+                font-size: 14px;
+            }
+
+            .welcoming {
+                height: auto;
+                padding-bottom: 30px;
+            }
+
+            .tr {
+                padding-top: 50px;
+                margin-left: 20px;
+                margin-right: 20px;
+                text-align: center;
+            }
+
+            .tr h1 {
+                font-size: 28px;
+            }
+
+            .body2 {
+                height: auto;
+                text-align: center;
+            }
+
+            .skills {
+                display: block;
+                width: 90%;
+                margin: 20px auto;
+                height: auto;
+                min-height: 400px;
+            }
+
+            .skills p {
+                height: auto;
+                min-height: 200px;
+            }
+
+            .footr {
+                height: auto;
+                text-align: center;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .gg {
+                display: block;
+                width: 90%;
+                margin: 10px auto;
+                height: auto;
+            }
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: black;
+        }
+
+        .active {
+            color: rgb(134, 184, 224);
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="navigation">
+        <ul>
+            <li>
+                <a id="home-link">HOME</a>
+                <a id="skills-link">SKILLS</a>
+                <a id="contact-link">CONTACT</a>
+            </li>
+        </ul>
+    </div>
+    <div class="welcoming">
+        <div class="tr">
+            <h1>
+                HELLO. I AM SAM.
+            </h1>
+            <p>
+                Aiming to produce the best product and more productive product for my clients
+            </p>
+            <button id="know-me-btn">GET TO KNOW ME</button>
+            <button id="contact-me-btn">CONTACT ME</button>
+        </div>
+        
+    </div>
+    <div class="divider"></div>
+
+    <div class="body2">
+        <h3>
+            SKILLS:
+        </h3>
+        <div class="skills">
+            <div class="overlay">
+                <h6>CODING</h6>
+                <div class="divider"></div>
+                <p>HTML5 & CSS3: Building website structure and styling with modern techniques like Flexbox and Grid
+                    layouts
+                    JavaScript & jQuery: Adding interactivity, animations, and dynamic content to web pages
+                    Responsive Design: Ensuring websites work perfectly on all devices - phones, tablets, and desktops
+                </p>
+                <button class="view-skill-btn">VIEW</button>
+            </div>
+        </div>
+        <div class="skills">
+            <div class="overlay">
+                <h6>PROGRAMMING</h6>
+                <div class="divider"></div>
+                <p>Programming Languages: Python, Java, C++, or C# for building robust applications
+                    Software Development: Writing clean, efficient, and maintainable code following best practices
+                    Problem Solving: Breaking down complex problems and creating algorithmic solutions
+                </p>
+                <button class="view-skill-btn">VIEW</button>
+            </div>
+        </div>
+        <div class="skills">
+            <div class="overlay">
+                <h6>NETWORKING</h6>
+                <div class="divider"></div>
+                <p>Network Configuration: Setting up and managing local area networks (LAN) and wireless networks
+                    Network Security: Implementing firewalls, VPNs, and security protocols to protect data
+                    Troubleshooting: Diagnosing and resolving network connectivity issues
+                </p>
+                <button class="view-skill-btn">VIEW</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="footr">
+        <div class="divider"></div>
+
+        <div class="gg">
+            <h3>About</h3>
+            <p>Aiming to maintain professionalism in any projects I am undertaking
+                I am still a student but I have 2 years of experience. You can visit my GitHub account
+                Have done more than 100 self projects </p>
+        </div>
+        <div class="gg">
+            <h3>Contacts</h3>
+            <p>EMAIL: KIHUSAMUEL935@GMAIL.COM</p>
+            <p>CALL: 0748281670</p>
+        </div>
+        <div class="gg">
+            <h3>Follow me on</h3>
+            <p>WHATSAPP | EMAIL | YOUTUBE | TWITTER</p>
+        </div>
+    </div>
+
+
+
+    <script>
+        // Fix typos and add JavaScript functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            // Fix navigation links to scroll to sections
+            document.getElementById('home-link').addEventListener('click', function () {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            document.getElementById('skills-link').addEventListener('click', function () {
+                document.querySelector('.body2').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            document.getElementById('contact-link').addEventListener('click', function () {
+                document.querySelector('.footr').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            // Get to know me button
+            document.getElementById('know-me-btn').addEventListener('click', function () {
+                document.querySelector('.body2').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            // Contact me button
+            document.getElementById('contact-me-btn').addEventListener('click', function () {
+                document.querySelector('.footr').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            // Modal functionality
+            const skillModal = document.getElementById('skill-modal');
+            const projectModal = document.getElementById('project-modal');
+            const closeButtons = document.getElementsByClassName('close');
+
+
+            // Add active state to navigation links when scrolling
+            window.addEventListener('scroll', function () {
+                const skillsSection = document.querySelector('.body2');
+                const footerSection = document.querySelector('.footr');
+                const homeLink = document.getElementById('home-link');
+                const skillsLink = document.getElementById('skills-link');
+                const contactLink = document.getElementById('contact-link');
+
+                // Remove active class from all links
+                homeLink.classList.remove('active');
+                skillsLink.classList.remove('active');
+                contactLink.classList.remove('active');
+
+                // Determine which section is in view
+                const scrollPosition = window.scrollY;
+
+                if (scrollPosition < skillsSection.offsetTop - 100) {
+                    homeLink.classList.add('active');
+                } else if (scrollPosition < footerSection.offsetTop - 100) {
+                    skillsLink.classList.add('active');
+                } else {
+                    contactLink.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

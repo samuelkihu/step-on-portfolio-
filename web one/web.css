@@ -1,0 +1,146 @@
+.navigation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 98%;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    color: white;
+    padding: 10px;
+    text-align: center;
+    z-index: 1000;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 200px;
+    border-radius: 12px;
+
+}
+
+.navigation a {
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius: 12px;
+
+}
+
+.navigation a:hover {
+    text-decoration: underline;
+  transform: scale(1.2);
+}
+
+.navigation ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation ul li {
+    display: inline;
+    margin-right: 10px;
+}
+
+.navigation ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.navigation ul li a:hover {
+    text-decoration: underline;
+}
+
+.navigation ul li a.active {
+    font-weight: bold;
+    text-decoration: underline ;
+}
+
+.navigation ul li a.active:hover {
+    text-decoration: none;
+
+}
+
+.navigation ul li a.active:visited {
+    color: rgb(12, 229, 44);
+}
+
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+button:hover {
+    text-decoration: underline;
+}
+
+.bdd {
+    background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80");
+    background-size: cover;
+    margin-top: 80px;
+    
+}
+.mai{
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+ 
+}
+p {
+    font-weight: 500;
+    font-size: 18px;
+
+
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+
+    color: black;
+    font-family: Arial, sans-serif;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+
+
+    padding: 10px;
+}
+
+h1:hover {
+    text-decoration: underline;
+    cursor: pointer;
+    color: rgb(40, 33, 33);
+}
+
+.footer {
+    border-radius: 12px;
+    bottom: 0;
+    left: 0;
+    width: 99%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 100px;
+}
+
+.footer a {
+    color: greenyellow;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
